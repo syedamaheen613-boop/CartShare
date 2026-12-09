@@ -4,7 +4,7 @@ CartShare is a front-end web app that lets roommates, office teams or travel gro
 
 > Internship Studio – Web Design project ("The CartShare Challenge")
 
-**Live demo:** `https://syedamaheen613-boop.github.io/CartShare/` *(update after deploying)*
+**Live demo:** `https://syedamaheen613-boop.github.io/CartShare/` 
 
 ---
 
