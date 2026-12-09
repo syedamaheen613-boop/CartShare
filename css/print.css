@@ -1,0 +1,26 @@
+/* =========================================================
+   CartShare – print stylesheet (loaded with media="print")
+   Only the receipt is printed; the rest of the app is hidden.
+   ========================================================= */
+
+@page { size: A4; margin: 14mm; }
+
+body { background: #fff !important; color: #000 !important; display: block !important; }
+
+.no-print,
+.modal,
+.modal-backdrop,
+.toast-container,
+.offcanvas-backdrop { display: none !important; }
+
+.print-only { display: block !important; }
+
+#printArea { font-family: "Rubik", Arial, sans-serif; font-size: 11pt; }
+#printArea .receipt { font-size: 11pt; color: #000; }
+#printArea h2, #printArea h3 { color: #000; }
+#printArea table { border-collapse: collapse; width: 100%; }
+#printArea th, #printArea td { border-bottom: 1px solid #bbb; }
+#printArea tr { page-break-inside: avoid; }
+#printArea .split-card { border-color: #999; }
+#printArea .avatar { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+#printArea a { color: #000; text-decoration: none; }
